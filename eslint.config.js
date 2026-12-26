@@ -1,13 +1,15 @@
-'use strict';
-
-const {
+import {
   defineConfig,
+<<<<<<< HEAD
   globalIgnores,
 } = require('eslint/config');
+=======
+} from 'eslint/config';
+>>>>>>> 0a29755 (v7.8.0...v7.9.0)
 
-const config = require('@kellyselden/eslint-config');
+import config from '@kellyselden/eslint-config';
 
-module.exports = defineConfig([
+export default defineConfig([
   config,
 
   globalIgnores([
